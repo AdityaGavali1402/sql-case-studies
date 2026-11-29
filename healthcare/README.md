@@ -27,7 +27,7 @@ Table: `hospital_patients` (1,000 rows, generated with a recursive CTE so the wh
 
 ## Questions and Solutions
 
-### Q1. View all patients *(Basic)*
+### Q1. View all patients 
 
 **Business question:** Show every record in the table.
 
@@ -37,7 +37,7 @@ SELECT * FROM hospital_patients;
 
 **Output**
 
-*1,000 rows returned. First 3 shown:*
+* 1,000 rows returned. First 3 shown:*
 
 | Patient_ID | Patient_Name | Age | Gender | Disease | Doctor | Treatment_Cost | City |
 |---|---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ SELECT * FROM hospital_patients;
 
 ---
 
-### Q2. Senior patients *(Basic)*
+### Q2. Senior patients 
 
 **Business question:** Which patients are older than 60?
 
@@ -62,7 +62,7 @@ WHERE Age > 60;
 
 **Output**
 
-*222 rows returned. First 3 shown:*
+* 222 rows returned. First 3 shown:*
 
 | Patient_ID | Patient_Name | Age | Gender | Disease | Doctor | Treatment_Cost | City |
 |---|---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ WHERE Age > 60;
 
 ---
 
-### Q3. Female patients with high cost *(Basic)*
+### Q3. Female patients with high cost 
 
 **Business question:** Which female patients have treatment cost above ₹50,000?
 
@@ -88,7 +88,7 @@ WHERE Gender = 'Female'
 
 **Output**
 
-*200 rows returned. First 3 shown:*
+* 200 rows returned. First 3 shown:*
 
 | Patient_ID | Patient_Name | Age | Gender | Disease | Doctor | Treatment_Cost | City |
 |---|---|---|---|---|---|---|---|
@@ -101,7 +101,7 @@ WHERE Gender = 'Female'
 
 ---
 
-### Q4. Diabetes and heart disease *(Basic)*
+### Q4. Diabetes and heart disease 
 
 **Business question:** Which patients have Diabetes or Heart Disease?
 
@@ -113,7 +113,7 @@ WHERE Disease IN ('Diabetes', 'Heart Disease');
 
 **Output**
 
-*200 rows returned. First 3 shown:*
+* 200 rows returned. First 3 shown:*
 
 | Patient_ID | Patient_Name | Age | Gender | Disease | Doctor | Treatment_Cost | City |
 |---|---|---|---|---|---|---|---|
@@ -126,7 +126,7 @@ WHERE Disease IN ('Diabetes', 'Heart Disease');
 
 ---
 
-### Q5. Patients in three cities *(Basic)*
+### Q5. Patients in three cities
 
 **Business question:** Show patients from Mumbai, Pune or Delhi.
 
@@ -138,7 +138,7 @@ WHERE City IN ('Mumbai', 'Pune', 'Delhi');
 
 **Output**
 
-*300 rows returned. First 3 shown:*
+* 300 rows returned. First 3 shown:*
 
 | Patient_ID | Patient_Name | Age | Gender | Disease | Doctor | Treatment_Cost | City |
 |---|---|---|---|---|---|---|---|
@@ -151,7 +151,7 @@ WHERE City IN ('Mumbai', 'Pune', 'Delhi');
 
 ---
 
-### Q6. Top 10 costliest patients *(Basic)*
+### Q6. Top 10 costliest patients 
 
 **Business question:** Who are the 10 patients with the highest treatment cost?
 
@@ -184,7 +184,7 @@ LIMIT 10;
 
 ---
 
-### Q7. Overall treatment cost statistics *(Intermediate)*
+### Q7. Overall treatment cost statistics 
 
 **Business question:** What are the total, average, maximum and minimum treatment costs?
 
@@ -208,7 +208,7 @@ SELECT MIN(Treatment_Cost) AS Min_Treatment_Cost   FROM hospital_patients;
 
 ---
 
-### Q8. Total cost by disease *(Intermediate)*
+### Q8. Total cost by disease 
 
 **Business question:** How much does each disease cost the hospital in total?
 
@@ -238,7 +238,7 @@ GROUP BY Disease;
 
 ---
 
-### Q9. Diseases above ₹5,000,000 *(Intermediate)*
+### Q9. Diseases above ₹5,000,000 
 
 **Business question:** Which diseases have total cost above ₹5 million?
 
@@ -265,7 +265,7 @@ HAVING SUM(Treatment_Cost) > 5000000;
 
 ---
 
-### Q10. Top 5 patients with key details *(Intermediate)*
+### Q10. Top 5 patients with key details 
 
 **Business question:** Show the 5 costliest patients with ID, name, disease, doctor, cost and city.
 
