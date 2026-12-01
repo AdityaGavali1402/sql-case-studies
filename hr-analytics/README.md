@@ -37,7 +37,7 @@ SELECT * FROM employees;
 
 **Output**
 
-*1,000 rows returned. First 3 shown:*
+* 1,000 rows returned. First 3 shown:*
 
 | Employee_ID | Employee_Name | Department | Job_Role | Salary | Experience | Gender | City |
 |---|---|---|---|---|---|---|---|
