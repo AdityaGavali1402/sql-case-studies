@@ -27,7 +27,7 @@ Table: `employees` (1,000 rows, generated with a recursive CTE so the whole proj
 
 ## Questions and Solutions
 
-### Q1. View all employees *(Basic)*
+### Q1. View all employees 
 
 **Business question:** Show every record in the table.
 
@@ -50,7 +50,7 @@ SELECT * FROM employees;
 
 ---
 
-### Q2. High earners *(Basic)*
+### Q2. High earners 
 
 **Business question:** Which employees earn more than ₹100,000?
 
@@ -62,7 +62,7 @@ WHERE Salary > 100000;
 
 **Output**
 
-*400 rows returned. First 3 shown:*
+* 400 rows returned. First 3 shown:*
 
 | Employee_ID | Employee_Name | Department | Job_Role | Salary | Experience | Gender | City |
 |---|---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ WHERE Salary > 100000;
 
 ---
 
-### Q3. Experienced IT staff *(Basic)*
+### Q3. Experienced IT staff 
 
 **Business question:** Which IT employees have more than 5 years of experience?
 
@@ -88,7 +88,7 @@ WHERE Department = 'IT'
 
 **Output**
 
-*75 rows returned. First 3 shown:*
+* 75 rows returned. First 3 shown:*
 
 | Employee_ID | Employee_Name | Department | Job_Role | Salary | Experience | Gender | City |
 |---|---|---|---|---|---|---|---|
@@ -101,7 +101,7 @@ WHERE Department = 'IT'
 
 ---
 
-### Q4. Finance and Marketing teams *(Basic)*
+### Q4. Finance and Marketing teams 
 
 **Business question:** Show employees in Finance or Marketing.
 
@@ -113,7 +113,7 @@ WHERE Department IN ('Finance', 'Marketing');
 
 **Output**
 
-*250 rows returned. First 3 shown:*
+* 250 rows returned. First 3 shown:*
 
 | Employee_ID | Employee_Name | Department | Job_Role | Salary | Experience | Gender | City |
 |---|---|---|---|---|---|---|---|
@@ -126,7 +126,7 @@ WHERE Department IN ('Finance', 'Marketing');
 
 ---
 
-### Q5. Employees in three cities *(Basic)*
+### Q5. Employees in three cities 
 
 **Business question:** Show employees in Mumbai, Pune or Bangalore.
 
@@ -138,7 +138,7 @@ WHERE City IN ('Mumbai', 'Pune', 'Bangalore');
 
 **Output**
 
-*300 rows returned. First 3 shown:*
+* 300 rows returned. First 3 shown:*
 
 | Employee_ID | Employee_Name | Department | Job_Role | Salary | Experience | Gender | City |
 |---|---|---|---|---|---|---|---|
@@ -151,7 +151,7 @@ WHERE City IN ('Mumbai', 'Pune', 'Bangalore');
 
 ---
 
-### Q6. Top 10 highest salaries *(Basic)*
+### Q6. Top 10 highest salaries 
 
 **Business question:** Who are the 10 highest-paid employees?
 
@@ -184,7 +184,7 @@ LIMIT 10;
 
 ---
 
-### Q7. Overall salary statistics *(Intermediate)*
+### Q7. Overall salary statistics 
 
 **Business question:** What are the total, average, maximum and minimum salaries?
 
@@ -208,7 +208,7 @@ SELECT MIN(Salary) AS Min_Salary   FROM employees;
 
 ---
 
-### Q8. Average salary by department *(Intermediate)*
+### Q8. Average salary by department 
 
 **Business question:** What is the average salary in each department?
 
@@ -236,7 +236,7 @@ GROUP BY Department;
 
 ---
 
-### Q9. Departments with average salary above ₹90,000 *(Intermediate)*
+### Q9. Departments with average salary above ₹90,000 
 
 **Business question:** Which departments have an average salary above ₹90,000?
 
@@ -261,7 +261,7 @@ HAVING AVG(Salary) > 90000;
 
 ---
 
-### Q10. Top 5 earners with key details *(Intermediate)*
+### Q10. Top 5 earners with key details 
 
 **Business question:** Show the 5 highest-paid employees with ID, name, department, role, salary and city.
 
