@@ -27,7 +27,7 @@ Table: `retail_sales` (1,000 rows, generated with a recursive CTE so the whole p
 
 ## Questions and Solutions
 
-### Q1. View all sales *(Basic)*
+### Q1. View all sales 
 
 **Business question:** Show every record in the table.
 
@@ -50,7 +50,7 @@ SELECT * FROM retail_sales;
 
 ---
 
-### Q2. High unit-price sales *(Basic)*
+### Q2. High unit-price sales 
 
 **Business question:** Which sales have a unit price above ₹300?
 
@@ -75,7 +75,7 @@ WHERE Unit_Price > 300;
 
 ---
 
-### Q3. Bulk purchases of pricey items *(Basic)*
+### Q3. Bulk purchases of pricey items 
 
 **Business question:** Which sales have quantity above 5 and unit price above ₹200?
 
@@ -101,7 +101,7 @@ WHERE Quantity > 5
 
 ---
 
-### Q4. Grocery and Beverages *(Basic)*
+### Q4. Grocery and Beverages 
 
 **Business question:** Show sales in the Grocery or Beverages categories.
 
@@ -126,7 +126,7 @@ WHERE Category IN ('Grocery', 'Beverages');
 
 ---
 
-### Q5. Sales in three stores *(Basic)*
+### Q5. Sales in three stores 
 
 **Business question:** Show sales from Pune Central, Mumbai Central or Delhi Market.
 
@@ -151,7 +151,7 @@ WHERE Store IN ('Pune Central', 'Mumbai Central', 'Delhi Market');
 
 ---
 
-### Q6. Top 10 highest unit prices *(Basic)*
+### Q6. Top 10 highest unit prices 
 
 **Business question:** Which are the 10 highest unit-price sales?
 
@@ -184,7 +184,7 @@ LIMIT 10;
 
 ---
 
-### Q7. Overall sales statistics *(Intermediate)*
+### Q7. Overall sales statistics 
 
 **Business question:** What are the total quantity, average, maximum and minimum unit price?
 
@@ -208,7 +208,7 @@ SELECT MIN(Unit_Price) AS Min_Unit_Price    FROM retail_sales;
 
 ---
 
-### Q8. Quantity sold by category *(Intermediate)*
+### Q8. Quantity sold by category 
 
 **Business question:** How many units were sold in each category?
 
@@ -233,7 +233,7 @@ GROUP BY Category;
 
 ---
 
-### Q9. Categories above 1,000 units *(Intermediate)*
+### Q9. Categories above 1,000 units 
 
 **Business question:** Which categories sold more than 1,000 units?
 
@@ -257,7 +257,7 @@ HAVING SUM(Quantity) > 1000;
 
 ---
 
-### Q10. Top 5 sales with key details *(Intermediate)*
+### Q10. Top 5 sales with key details 
 
 **Business question:** Show the 5 highest unit-price sales with ID, product, category, quantity, price and store.
 
