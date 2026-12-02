@@ -37,7 +37,7 @@ SELECT * FROM retail_sales;
 
 **Output**
 
-*1,000 rows returned. First 3 shown:*
+* 1,000 rows returned. First 3 shown:*
 
 | Sale_ID | Product | Category | Quantity | Unit_Price | Discount | Sale_Date | Store |
 |---|---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ WHERE Unit_Price > 300;
 
 **Output**
 
-*300 rows returned. First 3 shown:*
+* 300 rows returned. First 3 shown:*
 
 | Sale_ID | Product | Category | Quantity | Unit_Price | Discount | Sale_Date | Store |
 |---|---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ WHERE Quantity > 5
 
 **Output**
 
-*200 rows returned. First 3 shown:*
+* 200 rows returned. First 3 shown:*
 
 | Sale_ID | Product | Category | Quantity | Unit_Price | Discount | Sale_Date | Store |
 |---|---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ WHERE Category IN ('Grocery', 'Beverages');
 
 **Output**
 
-*400 rows returned. First 3 shown:*
+* 400 rows returned. First 3 shown:*
 
 | Sale_ID | Product | Category | Quantity | Unit_Price | Discount | Sale_Date | Store |
 |---|---|---|---|---|---|---|---|
@@ -138,7 +138,7 @@ WHERE Store IN ('Pune Central', 'Mumbai Central', 'Delhi Market');
 
 **Output**
 
-*375 rows returned. First 3 shown:*
+* 375 rows returned. First 3 shown:*
 
 | Sale_ID | Product | Category | Quantity | Unit_Price | Discount | Sale_Date | Store |
 |---|---|---|---|---|---|---|---|
